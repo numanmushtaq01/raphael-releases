@@ -1,0 +1,16 @@
+Project: LineageOS
+Device: Redmi K20 Pro (raphael)
+Release: Unofficial
+Build Type: Stable
+Maintainer: NumaanMushtaq
+
+08/11/2026
+
+*Initial Android 17 (A17) build
+*Linux 6.12 kernel
+*Clean flash is mandatory
+*December Security Patch
+*nikcore gapps recomended
+*Latest LineageOS source changes
+*Default kernel comes pre-rooted
+*Various miscellaneous improvements and changes
